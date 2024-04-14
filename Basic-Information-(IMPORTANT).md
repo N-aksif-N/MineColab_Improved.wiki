@@ -31,18 +31,21 @@ Today, I will tell you the basis information for developing the main functions. 
 
 - LOG:
 > Purpose: Print color texts
+
 > Mechanism: 
 
 ![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/f9ddcf7b-4eeb-4abc-be2e-4f136ac14c8c)
  
 - GET:
 > Purpose: HTML parse.
+
 > Mechanism:
 
 ![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/839a808c-8177-4b9f-96cb-fe8ae5719ef8)
 
 - DOWNLOAD_FILE:
 > Purpose: Download jar files.
+
 > Mechanism: 
 
 ![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/212b3731-fdba-461c-b7ff-4ae3c848e2b0)
@@ -51,14 +54,17 @@ Today, I will tell you the basis information for developing the main functions. 
 
 - COLABCONFIG_LOAD:
 > Purpose: Load colabconfig content
+
 > Mechanism: In-process
 
 - SERVER_IN_USE:
 > Purpose: Get servers that are in use.
+
 > Mechanism: In-process
 
 ## Function 3: INSTALL_JAVA
 > Purpose: Install Java (Java 8 for versions < 1.17 except from 1.16.5 and Java 17 for versions > 1.17)
+
 > Mechanism: In-process
 
 ## Function 4: SERVERSJAR
