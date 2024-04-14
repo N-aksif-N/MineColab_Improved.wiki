@@ -7,7 +7,6 @@
   <a href="https://github.com/N-aksif-N/MineColab_Improved/releases/download/0.1.1/MinecolabImproved.ipynb" target="_parent"><img src="https://cdn-icons-png.flaticon.com/128/10741/10741247.png" alt="Download" width="20" height="20"></a> 
 </p>
 
-# Introduction
 Today, I will tell you the basis information for developing the main functions. Let's deep down, right now!
 
 ## Python libraries: 
