@@ -6,5 +6,15 @@
   <a href="https://colab.research.google.com/github/N-aksif-N/MineColab_Improved/blob/free-config/MineColabImproved.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
   <a href="https://github.com/N-aksif-N/MineColab_Improved/releases/download/0.1.1/MinecolabImproved.ipynb" target="_parent"><img src="https://cdn-icons-png.flaticon.com/128/10741/10741247.png" alt="Download" width="20" height="20"></a> 
 </p>
-
 Welcome to the Minecolab wiki!
+
+# Introduction: 
+- This wiki is all about how the functions in the scripts work.
+- It is important for developers/ contributors to read this. 
+# Pages:
+- [**Install, Choose, Delete servers**](https://github.com/N-aksif-N/MineColab_Improved)
+- [**Run server/ Console**](https://github.com/N-aksif-N/MineColab_Improved) 
+- [**Software**](https://github.com/N-aksif-N/MineColab_Improved)
+- [**Install plugins, mods, mod packs**](https://github.com/N-aksif-N/MineColab_Improved)
+- [**Backup server**](https://github.com/N-aksif-N/MineColab_Improved)
+- [**In-process**](https://github.com/N-aksif-N/MineColab_Improved)
