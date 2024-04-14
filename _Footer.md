@@ -1,0 +1,67 @@
+<p align="center"><a href="https://github.com/N-aksif-N/MineColab"><img src="https://raw.githubusercontent.com/N-aksif-N/MineColab/master/minecolab.png" alt="Logo" height="80"/></a></p>
+<h1 align="center">Mine Colab [Improved]</h1>
+<p align="center">Run Minecraft Server on Google Colab</p>
+<p align="right">
+  <a target="_blank" href="https://github.com/N-aksif-N/Minecolab"><img src="https://img.shields.io/github/stars/N-aksif-N/Minecolab.svg?style=social&label=Star" alt="Star"></a>
+  <a href="https://colab.research.google.com/github/N-aksif-N/MineColab_Improved/blob/free-config/MineColabImproved.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+  <a href="https://github.com/N-aksif-N/MineColab_Improved/releases/download/0.1.1/MinecolabImproved.ipynb" target="_parent"><img src="https://cdn-icons-png.flaticon.com/128/10741/10741247.png" alt="Download" width="20" height="20"></a> 
+</p>
+
+# Introduction
+Today, I will tell you the basic function which used to be a base for the main functions. Let's deep down, right now!
+
+## Python libraries: 
+
+ Libraries     |    Commands   | Uses                              | X |Libraries     |    Commands   | Uses                              
+ ------------- |:-------------:| --------------------------------: |---|------------- |:-------------:| --------------------------------: 
+ os            | environ()     | Setting java environment          | X |jproperties   | Properties()      | Read server.properties files
+ os.path       | exists()      | Checking exsisting folder         | X |rich          | print()           | print color texts
+ requests      | get()         | HTML Parse                        | X |google.colab  | drive()           | Mounting google drive
+ time          | sleep()       | Wait for done (Commands)          | X |pyngrok       | ngrok()           | Ngrok connecting
+ json          | load()        | Transform to dict type            | X |pyngrok       | conf()            | Ngrok configuring
+ json          | dump()        | Dumping dict values to .txt files | X |bs4           | BeautifulSoup4()  | HTML Parse 
+
+## Global variables:
+ - drive_path   : Path to your drive files.
+ - SERVERCONFIG : Path to your serverconfig.txt file.
+ - COLABCONFIG  : Function but used for getting path to colabconfig.txt file.
+ - JAR_LIST_RUN : Function, return dict include jar file name for each software.
+
+## Function 1: LOG, GET, DOWNLOAD_FILE -- Necessary function
+
+- LOG:
+> Purpose: Print color texts
+> Mechanism: 
+
+![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/f9ddcf7b-4eeb-4abc-be2e-4f136ac14c8c)
+ 
+- GET:
+> Purpose: HTML parse.
+> Mechanism:
+
+![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/839a808c-8177-4b9f-96cb-fe8ae5719ef8)
+
+- DOWNLOAD_FILE:
+> Purpose: Download jar files.
+> Mechanism: 
+
+![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/212b3731-fdba-461c-b7ff-4ae3c848e2b0)
+
+## Function 2: COLABCONFIG_LOAD, SERVER_IN_USE
+
+- COLABCONFIG_LOAD:
+> Purpose: Load colabconfig content
+> Mechanism: In-process
+
+- SERVER_IN_USE:
+> Purpose: Get server which are in used.
+> Mechanism: In-process
+
+## Function 3: INSTALL_JAVA
+> Purpose: Install Java (Java 8 for versions < 1.17 except from 1.16.5 and Java 17 for versions > 1.17)
+> Mechanism: In-process
+
+## Function 4: SERVERSJAR
+-- Inprocess
+ 
+ 
