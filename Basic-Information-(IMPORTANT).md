@@ -7,7 +7,7 @@
   <a href="https://github.com/N-aksif-N/MineColab_Improved/releases/download/0.1.1/MinecolabImproved.ipynb" target="_parent"><img src="https://cdn-icons-png.flaticon.com/128/10741/10741247.png" alt="Download" width="20" height="20"></a> 
 </p>
 
-Today, I will tell you the basis information for developing the main functions. Let's deep down, right now!
+Today, I will explain the basic information for developing the main functions. Because each main function has its own small function, I will tell it on the page that describes the main function.
 
 ## Python libraries: 
 
@@ -24,7 +24,7 @@ Today, I will tell you the basis information for developing the main functions. 
  - drive_path   : Path to your drive files.
  - SERVERCONFIG : Path to your serverconfig.txt file.
  - COLABCONFIG  : Function but used for getting the path to colabconfig.txt file.
- - JAR_LIST_RUN : Function, return dict including jar file name for each software.
+ - JAR_LIST_RUN : Function, return dict value including jar file name for each software.
 
 ## Function 1: LOG, GET, DOWNLOAD_FILE -- Necessary function
 
