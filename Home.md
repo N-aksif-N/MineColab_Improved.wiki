@@ -12,3 +12,12 @@
 ## Introduction: 
 - This wiki is all about how the functions in the scripts work.
 - It is important for developers/ contributors to read this. 
+
+## Pages:
+
+<details>
+  <summary></summary>
+  
+  - [Basic Information (IMPORTANT)](https://github.com/N-aksif-N/MineColab_Improved/wiki/Basic-Information-(IMPORTANT))
+  - In - Process
+</details>
