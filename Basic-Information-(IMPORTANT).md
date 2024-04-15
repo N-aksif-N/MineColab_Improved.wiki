@@ -7,7 +7,7 @@
   <a href="https://github.com/N-aksif-N/MineColab_Improved/releases/download/0.1.1/MinecolabImproved.ipynb" target="_parent"><img src="https://cdn-icons-png.flaticon.com/128/10741/10741247.png" alt="Download" width="20" height="20"></a> 
 </p>
 
-Today, I will explain the basic information for developing the main functions. Because each main function has its own small function, I will tell it on the page that describes the main function.
+Today, I will explain the basic information for developing the main functions. Because each main function has its own small function, I will tell it on the page that describes the main function not in this page.
 
 ## Python libraries: 
 
@@ -50,11 +50,18 @@ Today, I will explain the basic information for developing the main functions. B
 
 - COLABCONFIG_LOAD:
   - Purpose: Load colabconfig content
-  - Mechanism: In-process
+  - Mechanism: 
+
+![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/6fc23fb7-e53f-43a7-88be-5a655df26735)
 
 - SERVER_IN_USE:
-  - Purpose: Get servers that are in use.
-  - Mechanism: In-process
+  - Purpose:
+     - Check whether server_name exists.
+     - Get servers that are in use. (if server_name is an empty string)
+  - Mechanism: 
+
+![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/a1f6ba3d-3a1b-495c-aa2c-d7a13dd8076a)
+
 
 ## Function 3: INSTALL_JAVA
 
