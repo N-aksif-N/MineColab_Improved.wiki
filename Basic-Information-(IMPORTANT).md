@@ -63,12 +63,4 @@ Today, I will explain the basic information for developing the main functions. B
 ![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/a1f6ba3d-3a1b-495c-aa2c-d7a13dd8076a)
 
 
-## Function 3: INSTALL_JAVA
-
-- Purpose: Install Java (Java 8 for versions < 1.17 except from 1.16.5 and Java 17 for versions > 1.17)
-- Mechanism: In-process
-
-## Function 4: SERVERSJAR
--- Inprocess
- 
- 
+That's all. Want more? Check out others in [Wiki](https://github.com/N-aksif-N/MineColab_Improved/wiki)
