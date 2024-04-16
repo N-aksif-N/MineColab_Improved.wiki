@@ -10,7 +10,7 @@
 # Welcome to the Minecolab wiki!
 
 ## Introduction: 
-- This wiki is all about how the functions in the scripts work.
+- This wiki is all about how the scripts of SET-UP cell work.
 - It is important for developers/ contributors to read this. 
 
 ## Pages:
