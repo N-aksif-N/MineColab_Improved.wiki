@@ -63,4 +63,5 @@ Today, I will explain the basic information for developing the main functions. B
 
 
 That's all. Want more? Check out others in [Wiki](https://github.com/N-aksif-N/MineColab_Improved/wiki)
+
 Want to ask anything? Join the discord: [Minecolab Helper](https://discord.gg/NfhanXBXj5)
