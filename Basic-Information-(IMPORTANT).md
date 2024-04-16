@@ -23,8 +23,7 @@ Today, I will explain the basic information for developing the main functions. B
 ## Global variables:
  - drive_path   : Path to your drive files.
  - SERVERCONFIG : Path to your serverconfig.txt file.
- - COLABCONFIG  : Function but used for getting the path to colabconfig.txt file.
- - JAR_LIST_RUN : Function, return dict value including jar file name for each software.
+ - COLABCONFIG  : Function but used for getting the path to colabconfig.txt file
 
 ## Function 1: LOG, GET, DOWNLOAD_FILE -- Necessary function
 
@@ -64,3 +63,4 @@ Today, I will explain the basic information for developing the main functions. B
 
 
 That's all. Want more? Check out others in [Wiki](https://github.com/N-aksif-N/MineColab_Improved/wiki)
+Want to ask anything? Join the discord: [Minecolab Helper](https://discord.gg/NfhanXBXj5)
