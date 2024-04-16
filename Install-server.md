@@ -65,7 +65,7 @@ bs4           | BeautifulSoup4()  | HTML Parse
       - arclight : https://files.hypoglycemia.icu/v1/files/arclight/minecraft, 
       - fabric: https://meta.fabricmc.net/v2/versions/game, forge: https://files.minecraftforge.net/net/minecraftforge/forge/index.html
     - Download URLs (jar): Because there are too many URLs to be added, I don't insert them here. Just look at the code.
-    - Mechanism: This image just tells about how the function works and doesn't go into details.
+    - Mechanism: 
 
 ![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/1106c17e-a75b-40f8-9baa-a798a182cc9a)
 
