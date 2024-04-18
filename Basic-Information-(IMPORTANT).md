@@ -25,6 +25,13 @@ Today, I will explain the basic information for developing the main functions. B
  - SERVERCONFIG : Path to your serverconfig.txt file. | `f'{drive_path}/server_list.txt'`
  - COLABCONFIG  : Function but used for getting the path to colabconfig.txt file. | `f"{drive_path}/{server_name}/colabconfig.txt"`
 
+## Files:
+- minecraft: The folder which stored all Minecraft server folders
+- colabconfig.txt: The file that include dict value: | `{'server_name': 'Your-server-name', 'server_type': 'Your-server-type', 'tunnel_service': 'your-tunnel-service'}`. 
+  - If you use ngrok service, colabconfig.txt will include: `{'server_name': 'Your-server-name', 'server_type': 'Your-server-type', 'tunnel_service': 'your-tunnel-service', 'authtoken': 'Your-ngrok-authtoken', 'region': 'Your-region'}`
+- serverconfig.txt: The file tell you the server which are in used also the minercraft server list. | `{'server_list': 'Server-list', 'server_in_use': 'Server-in-use'}`
+  - If you use ngrok service, serverconfig.txt will include: `{'server_list': 'Server-list', 'server_in_use': 'Server-in-use', 'tunnel_service': 'your-tunnel-service', 'authtoken': 'Your-ngrok-authtoken', 'region': 'Your-region'}`
+
 ## Function 1: LOG, GET, DOWNLOAD_FILE -- Necessary function
 
 - LOG:
