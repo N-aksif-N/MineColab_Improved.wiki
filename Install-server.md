@@ -217,3 +217,6 @@ else: raise Exception('Wrong given arguments')
 
 ![image](https://github.com/N-aksif-N/MineColab_Improved/assets/162333410/de7e3634-1c9a-453a-8feb-1775a124c171)
 
+That's all. Want more? Check out others in [Wiki](https://github.com/N-aksif-N/MineColab_Improved/wiki)
+
+Want to ask anything? Join the discord: [Minecolab Helper](https://discord.gg/NfhanXBXj5)
