@@ -21,9 +21,9 @@ Today, I will explain the basic information for developing the main functions. B
  json          | dump()        | Dumping dict values to .txt files | X |bs4           | BeautifulSoup4()  | HTML Parse 
 
 ## Global variables:
- - drive_path   : Path to your drive files.
- - SERVERCONFIG : Path to your serverconfig.txt file.
- - COLABCONFIG  : Function but used for getting the path to colabconfig.txt file
+ - drive_path   : Path to your drive files. | `'/content/drive/MyDrive/minecraft'`
+ - SERVERCONFIG : Path to your serverconfig.txt file. | `f'{drive_path}/server_list.txt'`
+ - COLABCONFIG  : Function but used for getting the path to colabconfig.txt file. | `f"{drive_path}/{server_name}/colabconfig.txt"`
 
 ## Function 1: LOG, GET, DOWNLOAD_FILE -- Necessary function
 
