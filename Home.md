@@ -19,5 +19,6 @@
   <summary></summary>
   
   - [Basic Information (IMPORTANT)](https://github.com/N-aksif-N/MineColab_Improved/wiki/Basic-Information-(IMPORTANT))
-  - In - Process
+  - [Install server](https://github.com/N-aksif-N/MineColab_Improved/wiki/Install-server)
+
 </details>
